@@ -38,4 +38,8 @@ Three posts from my [LinkedIn](https://www.linkedin.com/in/sagy-ashlag) series o
 
 [C-Tester](https://github.com/sagy101/C-Tester) checks C assignments against a reference solution. [Dedupe UI](https://github.com/sagy101/dedupe-ui) checks file contents before allowing deletion. [EnvDibs](https://github.com/sagy101/EnvDibs) lets teams reserve staging in Slack. [PersonalScripts](https://github.com/sagy101/PersonalScripts) is where I keep the scripts I’d otherwise lose in my terminal history.
 
-**After hours**, I’m building an anime tracker. I wanted my watchlist to feel like a bookshelf, so you can switch from a wall of posters to a row of illustrated spines.
+**After hours**, I’m building [Celbound](https://github.com/sagy101/celbound), a self-hosted anime tracker. I wanted my watchlist to feel like a bookshelf, so you can switch from a wall of posters to a row of illustrated spines.
+
+<p align="center">
+  <a href="assets/celbound.png"><img src="assets/celbound.png" width="300" alt="Celbound’s Up Next screen shows two episodes ready to watch and three airing this week."></a>
+</p>
